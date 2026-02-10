@@ -1,2 +1,2 @@
 # Learning-Github
-second `first` steps “back” into github
+I’m learning GitHub from an iPad and focusing on basic workflows.
